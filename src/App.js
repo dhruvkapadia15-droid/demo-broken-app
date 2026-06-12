@@ -47,7 +47,7 @@ function UserList() {
 function Header() {
   return (
     <header style={{ background: "#1a1a2e", color: "white", padding: "1rem" }}>
-      <h1>Demo App — {undeclaredVariable}</h1>
+      <h1>Demo App</h1>
     </header>
   );
 }
